@@ -140,11 +140,11 @@ class PianoKey:
                 2
             )
         else:
-            # Black keys show shift arrow + number
+            # Black keys show space + number
             kb_label_color = (200, 200, 255)  # Light blue/white for black keys
-            # Extract the number from keyboard_key (e.g., "Shift+1" -> "1")
+            # Extract the number from keyboard_key (e.g., "Space+1" -> "1")
             display_key = "^" + self.keyboard_key.split("+")[1]
-            kb_text_size = cv2.getTextSize(display_key, cv2.FONT_HERSHEY_SIMPLEX, 0.6, 2)[0]
+            kb_text_size = cv2.getTextSize(display_key, cv2.FONT_HERSHEY_SIMPLEX, 0.5, 2)[0]
             kb_text_x = self.x + (self.width - kb_text_size[0]) // 2
             kb_text_y = self.y + y_offset + self.height - 15
             
@@ -179,6 +179,9 @@ class KeyboardPiano:
             self.sounds = {}
             self.generate_sounds()
 
+        # Track space bar state
+        self.space_pressed = False
+        
         # Input handling with pynput
         self.listener = keyboard.Listener(
             on_press=self.on_press,
@@ -205,14 +208,14 @@ class KeyboardPiano:
             ("D5", 587.33, "9", ['9'], False),
             ("E5", 659.25, "0", ['0'], False),
             
-            # Sharp notes (black keys)
-            ("C#4", 277.18, "Shift+1", ['!'], True),
-            ("D#4", 311.13, "Shift+2", ['@'], True),
-            ("F#4", 369.99, "Shift+4", ['$'], True),
-            ("G#4", 415.30, "Shift+5", ['%'], True),
-            ("A#4", 466.16, "Shift+6", ['^'], True),
-            ("C#5", 554.37, "Shift+8", ['*'], True),
-            ("D#5", 622.25, "Shift+9", ['('], True),
+            # Sharp notes (black keys) - Space+number combinations
+            ("C#4", 277.18, "Space+1", ['space+1'], True),
+            ("D#4", 311.13, "Space+2", ['space+2'], True),
+            ("F#4", 369.99, "Space+4", ['space+4'], True),
+            ("G#4", 415.30, "Space+5", ['space+5'], True),
+            ("A#4", 466.16, "Space+6", ['space+6'], True),
+            ("C#5", 554.37, "Space+8", ['space+8'], True),
+            ("D#5", 622.25, "Space+9", ['space+9'], True),
         ]
         
         # Calculate key dimensions
@@ -239,9 +242,9 @@ class KeyboardPiano:
         
         # Create black keys on top
         black_positions = {
-            "Shift+1": 0, "Shift+2": 1,
-            "Shift+4": 3, "Shift+5": 4, "Shift+6": 5,
-            "Shift+8": 7, "Shift+9": 8,
+            "Space+1": 0, "Space+2": 1,
+            "Space+4": 3, "Space+5": 4, "Space+6": 5,
+            "Space+8": 7, "Space+9": 8,
         }
         
         black_keys = [n for n in notes_data if n[4]]
@@ -366,10 +369,26 @@ class KeyboardPiano:
 
     def on_press(self, key):
         try:
+            # Check if space bar is pressed
+            if key == keyboard.Key.space:
+                self.space_pressed = True
+                return
+            
             char = None
             if hasattr(key, 'char') and key.char:
                 char = key.char
             
+            # Check for space+number combinations
+            if self.space_pressed and char and char.isdigit():
+                combo_key = f"space+{char}"
+                if combo_key in self.key_map:
+                    piano_key = self.key_map[combo_key]
+                    if not piano_key.is_pressed:
+                        piano_key.is_pressed = True
+                        self.play_note(piano_key.note)
+                return
+            
+            # Regular key press
             if char and char in self.key_map:
                 piano_key = self.key_map[char]
                 if not piano_key.is_pressed:
@@ -380,10 +399,30 @@ class KeyboardPiano:
 
     def on_release(self, key):
         try:
+            # Check if space bar is released
+            if key == keyboard.Key.space:
+                self.space_pressed = False
+                # Release any sharp notes that might be pressed
+                for piano_key in self.keys:
+                    if piano_key.is_black and piano_key.is_pressed:
+                        piano_key.is_pressed = False
+                        self.stop_note(piano_key.note)
+                return
+            
             char = None
             if hasattr(key, 'char') and key.char:
                 char = key.char
             
+            # Check for space+number release
+            if char and char.isdigit():
+                combo_key = f"space+{char}"
+                if combo_key in self.key_map:
+                    piano_key = self.key_map[combo_key]
+                    if piano_key.is_pressed:
+                        piano_key.is_pressed = False
+                        self.stop_note(piano_key.note)
+            
+            # Regular key release
             if char and char in self.key_map:
                 piano_key = self.key_map[char]
                 if piano_key.is_pressed:
@@ -453,7 +492,7 @@ class KeyboardPiano:
         
         instructions = [
             "Press and HOLD keys 1-0 to play",
-            "Use Shift + number for sharp notes (#)",
+            "Use Space + number for sharp notes (#)",
             "Press 'Q' or ESC to quit"
         ]
         
@@ -467,7 +506,7 @@ def main():
     print("Starting Keyboard Piano...")
     print("Controls:")
     print("  - Press keys 1-0 for white keys")
-    print("  - Shift + 1-9 for black keys")
+    print("  - Space + 1-9 for black keys (sharps)")
     print("  - Q or ESC to quit")
     
     window_width = 1000

@@ -11,7 +11,7 @@ This means you can play legato (smooth) and staccato (short) styles.
 ## 📖 How to Read the Songs
 
 - **Numbers (1-0)** = Keys on your keyboard
-- **Shift+number** = Sharp notes (hold Shift while pressing)
+- **Space+number** = Sharp notes (hold Space while pressing)
 - **[chord]** = Press multiple keys together
 - **(--)** = Short pause/rest
 - **Bold numbers** = Hold longer (sustain)
@@ -108,7 +108,7 @@ In a one horse o-pen sleigh!
 ### 6. **Für Elise** (Opening) 🎹
 *Delicate and flowing, use the natural decay*
 ```
-2 Shift+1 2 Shift+1 2  1 5 2 **1** -- --
+2 Space+1 2 Space+1 2  1 5 2 **1** -- --
 
 Repeat and add:
 1 4 8  7 5 2 **4** -- --
@@ -141,15 +141,15 @@ There's a land that I heard of once in a lul-la-by
 ### 9. **Mission Impossible Theme** 🕵️
 *Fast and rhythmic! Sharp notes give it the spy vibe*
 ```
-Shift+5 6  Shift+5 6  Shift+5 6  Shift+5 6
-Shift+5 6  Shift+5 6  Shift+5 6  7 **8** --
+Space+5 6  Space+5 6  Space+5 6  Space+5 6
+Space+5 6  Space+5 6  Space+5 6  7 **8** --
 ```
 
 ### 10. **Pink Panther Theme** 🐆
 *Jazzy! Use sharps for that bluesy sound*
 ```
-1 2  Shift+1 1  Shift+6 Shift+4
-1 2  Shift+1 1  Shift+6 Shift+4
+1 2  Space+1 1  Space+6 Space+4
+1 2  Space+1 1  Space+6 Space+4
 
 (Repeat pattern with variations)
 ```
@@ -157,10 +157,10 @@ Shift+5 6  Shift+5 6  Shift+5 6  7 **8** --
 ### 11. **Imperial March (Star Wars)** ⭐
 *Strong and powerful! Heavy emphasis*
 ```
-**1** **1** **1**  Shift+6 **8** --
-7 6 5  **8** --  Shift+6 **8** --
+**1** **1** **1**  Space+6 **8** --
+7 6 5  **8** --  Space+6 **8** --
 
-7 6 5  **8** --  Shift+6 **8** --
+7 6 5  **8** --  Space+6 **8** --
 7 6 7  **5** -- -- --
 ```
 
@@ -205,7 +205,7 @@ Down: 0 9 8 7 6 5 4 2 **1** --
 ### **Exercise 4: Chromatic Scale with Sharps**
 *Uses ALL keys including sharps - great finger exercise!*
 ```
-1 Shift+1 2 Shift+2 4 Shift+4 5 Shift+5 6 Shift+6 7 8 Shift+8 9 Shift+9 **0**
+1 Space+1 2 Space+2 4 Space+4 5 Space+5 6 Space+6 7 8 Space+8 9 Space+9 **0**
 ```
 
 ### **Exercise 5: Chord Practice** 🎵
@@ -229,7 +229,7 @@ Practice progression:
 ### 13. **Someone Like You** (Adele)
 *Emotional and slow*
 ```
-1 4 Shift+4 5  Shift+4 4 **2** --
+1 4 Space+4 5  Space+4 4 **2** --
 Nev-er  mind   I'll find some-one like you
 ```
 
@@ -263,7 +263,7 @@ Repeat pattern with melody variations
 - **Rhythmic songs**: Match the beat with your presses
 
 ### **3. Experiment with Sharps** 🎵
-- Shift+1,2,4,5,6,8,9 add color and emotion
+- Space+1,2,4,5,6,8,9 add color and emotion
 - Use sharps for jazzy, bluesy, or mysterious sounds
 - Try replacing natural notes with sharps for variation
 
@@ -288,14 +288,14 @@ Try composing using these moods:
 Example: 1 2 4 5 **6** 5 4 2 **1**
 ```
 
-**Sad/Melancholic:** Use 7, 1, Shift+6, 6, 5, 4
+**Sad/Melancholic:** Use 7, 1, Space+6, 6, 5, 4
 ```
-Example: 1 7 Shift+6 **6** 5 4 2 **1**
+Example: 1 7 Space+6 **6** 5 4 2 **1**
 ```
 
 **Mysterious:** Lots of sharps and unusual intervals
 ```
-Example: 1 Shift+4 Shift+6 **8** Shift+9 7 Shift+5 **4**
+Example: 1 Space+4 Space+6 **8** Space+9 7 Space+5 **4**
 ```
 
 **Energetic:** Fast patterns, lots of movement
@@ -308,9 +308,9 @@ Example: 1-2-4-5-6-5-4-2-1-7-1-2-4-5-**6**
 ## 📝 Legend & Symbols
 
 | Symbol | Meaning |
-|--------|---------|
+|--------|---------||
 | 1-0 | Regular keys (natural notes) |
-| Shift+# | Sharp notes (hold Shift) |
+| Space+# | Sharp notes (hold Space) |
 | **Bold** | Hold longer / sustain |
 | -- | Short pause/rest |
 | [1+4+6] | Play together (chord) |
@@ -422,7 +422,7 @@ In a one horse o-pen sleigh!
 
 ### 7. **Für Elise** (Opening, Simplified)
 ```
-2 Shift+1 2 Shift+1 2 1 5 2 1
+2 Space+1 2 Space+1 2 1 5 2 1
 ```
 
 ### 8. **Somewhere Over the Rainbow** 🌈
@@ -443,19 +443,19 @@ There's a land that I heard of once in a lul-la-by
 
 ### 9. **Mission Impossible Theme**
 ```
-Shift+5 6 Shift+5 6 Shift+5 6 Shift+5 6
-Shift+5 6 Shift+5 6 Shift+5 6 7 8
+Space+5 6 Space+5 6 Space+5 6 Space+5 6
+Space+5 6 Space+5 6 Space+5 6 7 8
 ```
 
 ### 10. **Pink Panther Theme**
 ```
-1 2 Shift+1 1 Shift+6 Shift+4
+1 2 Space+1 1 Space+6 Space+4
 (repeat pattern)
 ```
 
 ### 11. **Imperial March (Star Wars)** ⭐
 ```
-1 1 1 Shift+6 8
+1 1 1 Space+6 8
 7 6 5 8 7 6 5 8
 ```
 
@@ -473,7 +473,7 @@ Shift+5 6 Shift+5 6 Shift+5 6 7 8
 ### **Exercise 2: Chromatic Scale**
 **Using all keys including sharps**
 ```
-1 Shift+1 2 Shift+2 4 Shift+4 5 Shift+5 6 Shift+6 7 8 Shift+8 9 Shift+9 0
+1 Space+1 2 Space+2 4 Space+4 5 Space+5 6 Space+6 7 8 Space+8 9 Space+9 0
 ```
 
 ### **Exercise 3: Finger Warm-up**
@@ -509,7 +509,7 @@ Let it be, let it be
 
 ### 14. **Someone Like You** (Adele)
 ```
-1 4 Shift+4 5 Shift+4 4 2
+1 4 Space+4 5 Space+4 4 2
 Nev-er mind I'll find some-one like you
 ```
 
@@ -522,7 +522,7 @@ Nev-er mind I'll find some-one like you
 3. **Practice Rhythm**: Pay attention to timing, not just notes
 4. **Record Yourself**: Listen back to improve
 5. **Experiment**: Try creating your own melodies!
-6. **Sharps Add Flavor**: Use Shift keys for bluesy/jazzy sounds
+6. **Sharps Add Flavor**: Use Space keys for bluesy/jazzy sounds
 
 ---
 
@@ -530,15 +530,15 @@ Nev-er mind I'll find some-one like you
 
 Try composing a short melody using these patterns:
 - **Happy Song**: Use mostly 1, 2, 4, 5, 6, 8
-- **Sad Song**: Use 1, 7, Shift+6, 6, 5
-- **Mysterious**: Use lots of sharps (Shift keys)
+- **Sad Song**: Use 1, 7, Space+6, 6, 5
+- **Mysterious**: Use lots of sharps (Space keys)
 - **Energetic**: Fast patterns like 1-2-4-5-4-2-1
 
 ---
 
 ## 📝 Legend
 - Numbers (1-0) = Keys on your keyboard
-- Shift+number = Sharp notes
+- Space+number = Sharp notes
 - (-) = Pause/rest
 - Multiple notes on same line = Play in sequence
 
